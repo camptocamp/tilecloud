@@ -1,4 +1,4 @@
-# Copyright (c) 2024-2026 Camptocamp
+# Copyright (c) 2024-2027 Camptocamp
 import time
 
 from tilecloud import Tile
